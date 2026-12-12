@@ -1,5 +1,5 @@
 function G = geo_escena(archivo)
-% GEO_ESCENA  Georreferencia del GeoTIFF exportado por gee_exportar.js (WGS 84 / UTM).
+% GEO_ESCENA  Georreferencia del GeoTIFF exportado por gee_ciudades_v3.js (WGS 84 / UTM).
 %   G.x0, G.y0 : coordenadas UTM (m) de la esquina superior izquierda de la escena
 %   G.sx, G.sy : tamaño del píxel en x y en y (m)
 %   G.zona     : zona UTM;  G.sur : true si es hemisferio sur;  G.epsg : código EPSG

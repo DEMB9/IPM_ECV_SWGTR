@@ -29,7 +29,7 @@ y supervisión) salen de la hoja `Hoja1` del Excel, filtrando el plan `POBREZA_2
    ni `writetable`.
 2. Descarga la **Tensor Toolbox 2.6** (<https://www.tensortoolbox.org> o la copia en
    <https://github.com/andrewssobral/tensor_toolbox>) y déjala en `MATLAB/GTR-master/demo_GTR/tensor_toolbox_2.6/`.
-3. Exporta las imágenes Sentinel-2 de cada ciudad con `MATLAB/swgtr/gee_exportar.js` en Google Earth
+3. Exporta las imágenes Sentinel-2 de cada ciudad con `MATLAB/swgtr/gee_ciudades_v3.js` en Google Earth
    Engine (medianas sin nubes de junio 2018 a diciembre 2019, bandas B2, B3, B4 y B8 a 10 m, más una
    banda con el nivel de IPM por manzana del CNPV 2018) y guárdalas en `MATLAB/datos/<ciudad>_s2_2018_2019.tif`.
    Las imágenes no están en el repositorio por su tamaño.

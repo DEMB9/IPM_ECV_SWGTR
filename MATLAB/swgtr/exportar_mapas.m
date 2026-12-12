@@ -20,7 +20,7 @@ end
 end
 
 function w = wkt_utm(epsg)
-% WKT (formato ESRI) de WGS 84 / UTM; gee_exportar.js exporta en EPSG:32618 (UTM 18N).
+% WKT (formato ESRI) de WGS 84 / UTM; gee_ciudades_v3.js exporta en EPSG:32618 (UTM 18N).
 if isempty(epsg) || ~any(floor(epsg/100) == [326 327])
     warning('el CRS no es WGS 84 / UTM: no se escribe .prj (asígnalo a mano en QGIS)');
     w = '';  return
